@@ -1,0 +1,25 @@
+/*
+Theme Name: Vitalead
+Theme URI:
+Author: hS3
+Author URI: hsd33v.dev
+Description: custom e-commerce theme
+Requires at least: 6.4
+Tested up to: 6.6
+Requires PHP: 7.0
+Version: 1.2
+License: GNU General Public License v2 or later
+License URI: http://www.gnu.org/licenses/gpl-2.0.html
+text domain: vitalead
+Tags: e-commerce, custom-menu, custom-logo, feature-images, footer- widgets, theme-options, translation-ready, blog, sticky-post threaded-comments
+*/
+@import "./reset-pseudo-elements.css"; 
+@import "tailwindcss/base";            
+@import "./fonts.css";                 
+@import "./base.css";                  
+@import "./layout.css";                
+@import "./components.css";
+@import "./media-queries.css";
+@import "./woocommerce.css";           
+@import "tailwindcss/components";      
+@import "tailwindcss/utilities";

@@ -1,0 +1,317 @@
+/* ---- Base ---- */
+:root {
+  --background-color: #e2e8f0;
+  --text-color: #64748b !important;
+  --font-base: 'IBMPlexSans',  -apple-system, sans-serif;
+  --font-paragraph: 'IBMPlexSans',  sans-serif;
+  --font-monospace: 'IBMPlexMono',  monospace;
+}
+/* Tema oscuro */
+html[data-theme="dark"] {
+    --background-color: #0f172a;
+    --text-color: #e2e8f0;
+    p, .p { color: #e2e8f0 }
+    li, .li { color: #e2e8f0 }
+}
+
+body {
+  overflow-x: hidden;
+  max-width: 100%;
+  background-color: var(--background-color);
+}
+
+textarea { field-sizing: content; }
+
+li, .li { color: #0f172a }
+
+svg { @apply stroke-2 text-indigo-600;}
+
+.tab{ @apply px-2 min-h-fit; }
+
+img { @apply mx-auto ;}
+
+/* Miniaturas */
+@media (min-width: 1280px) {
+  .thumb-wrapper {
+        display: block;
+        transform: scale(0.83);
+        transition: transform 0.8s ease;
+        -webkit-transition: transform 0.8s ease;
+        -moz-transition: transform 0.8s ease;
+        -ms-transition: transform 0.8s ease;
+        -o-transition: transform 0.8s ease;
+    }
+
+    .thumb-wrapper:hover {
+        transform: scale(1);
+    }
+
+    img.attachment-woocommerce_thumbnail.size-woocommerce_thumbnail {
+        position: relative;
+        z-index: 1;
+        filter: drop-shadow(5px 18px 6px rgba(0,0,0,0.38));
+        -webkit-filter: drop-shadow(5px 18px 6px rgba(0,0,0,0.38));
+
+        animation: none;
+        transition: animation 0.6s ease;
+    }
+
+    .thumb-wrapper:hover img.attachment-woocommerce_thumbnail.size-woocommerce_thumbnail {
+        animation: flotarImg 9s ease-in-out infinite;
+        -webkit-animation: flotarImg 9s ease-in-out infinite;
+    }
+
+  @keyframes flotarImg {
+    0% {
+      transform: translateY(0px);
+    }
+    50% {
+        transform: translateY(-15px);
+        -webkit-transform: translateY(-15px);
+        -moz-transform: translateY(-15px);
+        -ms-transform: translateY(-15px);
+        -o-transform: translateY(-15px);
+    }
+    100% {
+      transform: translateY(0px);
+    }
+}
+}
+ 
+.bg-hero {
+  background-image: url("/wp-content/uploads/bg-hero-img-portrait.webp");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+@media (min-width: 1024px) {
+  .bg-hero {
+  background-image: url("/wp-content/uploads/bg-hero-img.webp");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  }
+}
+.contenedor-fondo {
+      width: 100%;
+      height: 100vh;
+      overflow: hidden;
+      position: relative;
+    }
+.contenedor-fondo-post {
+      width: 83%;
+      height: auto;
+      overflow: hidden;
+
+    }
+
+.fondo-zoom {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  animation: zoomInOut 18s ease-in-out infinite;
+  -webkit-animation: zoomInOut 18s ease-in-out infinite;
+}
+.fondo-zoom-post {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  animation: zoomInOut 38s ease-in-out infinite;
+  -webkit-animation: zoomInOut 38s ease-in-out infinite;
+}
+@keyframes zoomInOut {
+      0% {
+        transform: scale(1);
+      }
+      50% {
+        transform: scale(1.08);
+        -webkit-transform: scale(1.08);
+        -moz-transform: scale(1.08);
+        -ms-transform: scale(1.08);
+        -o-transform: scale(1.08)
+      }
+      100% {
+        transform: scale(1);
+      }
+    }
+    .contenido {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      color: white;
+      text-align: center;
+      z-index: 10;
+    }
+
+    .contenido-post {
+      position: absolute;
+      top: 2%;
+      left: 22%;
+      transform: translate(-50%, -50%);
+      color: white;
+      text-align: center;
+      z-index: 10;
+      -webkit-transform: translate(-50%, -50%);
+      -moz-transform: translate(-50%, -50%);
+      -ms-transform: translate(-50%, -50%);
+      -o-transform: translate(-50%, -50%);
+}
+
+.curly {
+  background-image: url("/wp-content/uploads/vitalead-home-bg-img-hero-p.webp");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+@media (min-width: 1024px) {
+  .curly {
+  background-image: url("/wp-content/uploads/curly-v2.1_1024x1024.webp");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+}
+.beach {
+  background-image: url("/wp-content/uploads/vitalead-home-bg-img-beach-portrait-1.webp");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+@media (min-width: 1024px) {
+  .beach {
+  background-image: url("/wp-content/uploads/vitalead-home-bg-img-beach.webp");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+}
+.bh {
+  position: sticky;
+}
+.run {
+  background-image: url("/wp-content/uploads/vitalead-home-bg-img-runing-portrait-1.webp");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: top;
+}
+@media (min-width: 1024px) {
+  .run {
+  background-image: url("/wp-content/uploads/vitalead-home-bg-img-runing.webp");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: top;
+}
+}
+.pill {
+  background-image: url("/wp-content/uploads/vitalead-home-bg-img-hold-pill-R-portrait-1.webp");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: top;
+}
+@media (min-width: 1024px) {
+  .pill {
+  background-image: url("/wp-content/uploads/vitalead-home-bg-img-hold-pill-R.webp");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: top;
+}
+}
+.glutathione {
+  background-image: url("/wp-content/uploads/L-Glutathione-background-img.webp");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+.primrose {
+  background-image: url("/wp-content/uploads/Evening-Primrose-Oil-background-img.webp");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+.cider {
+  background-image: url("/wp-content/uploads/Apple-Cider-Vinegar-background.webp");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+.blackseed {
+  background-image: url("/wp-content/uploads/Black-Seed-Oil-background-img.webp");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+.resveratrol {
+  background-image: url("/wp-content/uploads/Trans-Resveratrol-background-img.webp");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+.dinucleotide {
+  background-image: url("/wp-content/uploads/NAD-background-img.webp");
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+.cysteine {
+  background-image: url("/wp-content/uploads/N-Acetyl-L-Cysteine-background-img.webp");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+.chorella {
+  background-image: url("/wp-content/uploads/Chlorella-background-img.webp");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+.lithium {
+  background-image: url("/wp-content/uploads/Lithium-background-img.webp");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+.turmeric {
+  background-image: url("/wp-content/uploads/Turmeric-background-img.webp");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+.theanine {
+  background-image: url("/wp-content/uploads/L-Theanine-background-img.webp");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+}.riboside {
+  background-image: url("/wp-content/uploads/Nicotinamide-background-img.webp");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+/* Sin pseudo-elementos en body */
+body::after,
+body::before {
+  content: none !important;
+  display: none !important;
+}
+body {
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+/* Solo para lectores de pantalla */
+.widget_shopping_cart_live_region,
+div[aria-live="polite"],
+div[role="status"] {
+  position: absolute !important;
+  width: 1px !important;
+  height: 1px !important;
+  margin: -1px !important;
+  padding: 0 !important;
+  overflow: hidden !important;
+  clip: rect(0, 0, 0, 0) !important;
+  white-space: nowrap !important;
+  border: 0 !important;
+}
+/* Oculto mientras se recupera el scroll (header.php) */
+html.vitalead-restoring body { visibility: hidden; }

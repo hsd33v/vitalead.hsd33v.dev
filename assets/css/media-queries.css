@@ -1,0 +1,97 @@
+ /* .blog = portada · .single-product = ficha · article = entradas y páginas */
+
+@media (min-width: 390px) {
+  .blog .vitalResearch { width: 24rem !important; }
+  .single-product .vitalResearch { width: 24rem !important; }
+}
+
+/* ---- Móvil ---- */
+
+@media (min-width: 320px) and (max-width: 359.98px) {
+  .blog .vitalResearch { min-height: 51dvh !important;  }
+}
+
+@media (min-width: 360px) and (max-width: 374.98px) {
+  .blog .vitalResearch { min-height: 63dvh !important;  }
+}
+
+@media (min-width: 375px) and (max-width: 389.98px) {
+  .blog .vitalResearch { min-height: 72dvh !important;  }
+  article:not(.vitalResearch) { min-height: 72dvh !important; }
+}
+
+@media (min-width: 390px) and (max-width: 411.98px) {
+  .blog .vitalResearch { min-height: 60dvh !important;  }
+  article:not(.vitalResearch) { min-height: 60dvh !important; }
+}
+
+@media (min-width: 412px) and (max-width: 429.98px) {
+  .blog .vitalResearch { min-height: 57dvh !important; }
+  article:not(.vitalResearch) { min-height: 55dvh !important; }
+}
+
+@media (min-width: 430px) and (max-width: 539.98px) {
+  .blog .vitalResearch { min-height: 55dvh !important;  }
+  article:not(.vitalResearch) { min-height: 55dvh !important; }
+}
+
+@media (min-width: 540px) and (max-width: 689.98px) {
+  .blog .vitalResearch { min-height: 51dvh !important;  }
+  article:not(.vitalResearch) { min-height: 55dvh !important; }
+}
+
+/* ---- Tablet ---- */
+
+@media (min-width: 690px) and (max-width: 719.98px) {
+  .blog .vitalResearch { min-height: 51dvh !important;  }
+  article:not(.vitalResearch) { min-height: 55dvh !important; }
+}
+
+@media (min-width: 712px) and (max-width: 767.98px) {
+  .blog .vitalResearch { min-height: 44dvh !important;  }
+  article:not(.vitalResearch) { min-height: 45dvh !important;  }
+}
+
+@media (min-width: 768px) and (max-width: 799.98px) {
+  .blog .vitalResearch { min-height: 50dvh !important;  }
+  article:not(.vitalResearch) { min-height: 50dvh !important; }
+}
+
+@media (min-width: 800px) and (max-width: 828.98px) {
+  .blog .vitalResearch { min-height: 43dvh !important;   }
+  article:not(.vitalResearch) { min-height: 44dvh !important;  }
+}
+
+@media (min-width: 829px) and (max-width: 852.98px) {
+  .blog .vitalResearch { min-height: 51dvh !important; }
+  article:not(.vitalResearch) { min-height: 50dvh !important; }
+}
+
+@media (min-width: 853px) and (max-width: 881.98px) {
+  .blog .vitalResearch { min-height: 51dvh !important;  }
+  article:not(.vitalResearch) { min-height: 50dvh !important; }
+}
+
+@media (min-width: 882px) and (max-width: 911.98px) {
+  .blog .vitalResearch { min-height: 33rem !important; }
+  article:not(.vitalResearch) { min-height: 50dvh !important; }
+}
+
+@media (min-width: 912px) and (max-width: 1023.98px)  {
+  .blog .vitalResearch { min-height: 50dvh !important;  }
+  article:not(.vitalResearch) { min-height: 50dvh !important; }
+}
+@media (min-width: 1024px) and (max-height: 1366px) and (orientation: portrait)  {
+  .blog .vitalResearch { min-height: 38dvh !important;   }
+  article:not(.vitalResearch) { min-height: 66dvh !important;   }
+}
+
+@media (min-width: 1024px) and (max-height: 1279.99px) and (orientation: landscape)  {
+  .blog .vitalResearch { min-height: 51dvh !important; }
+  article:not(.vitalResearch) { min-height: 66dvh !important; }
+}
+/* ---- Escritorio ---- */
+@media (min-width: 1280px) {
+  .blog .vitalResearch { min-height: 50dvh !important;    }
+  article:not(.vitalResearch) { min-height: 59dvh !important; }
+}

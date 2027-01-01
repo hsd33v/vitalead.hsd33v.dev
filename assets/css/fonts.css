@@ -1,0 +1,137 @@
+/* IBM Plex Sans */
+@font-face {
+  font-family: 'IBMPlexSans';
+  src: url('assets/fonts/IBM-Plex-Sans/woff2/IBMPlexSans-SemiBold.woff2') format('woff2'),
+       url('assets/fonts/IBM-Plex-Sans/woff/IBMPlexSans-SemiBold.woff') format('woff');
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'IBMPlexSans';
+  src: url('assets/fonts/IBM-Plex-Sans/woff2/IBMPlexSans-Medium.woff2') format('woff2'),
+       url('assets/fonts/IBM-Plex-Sans/woff/IBMPlexSans-Medium.woff') format('woff');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'IBMPlexSans';
+  src: url('assets/fonts/IBM-Plex-Sans/woff2/IBMPlexSans-Regular.woff2') format('woff2'),
+       url('assets/fonts/IBM-Plex-Sans/woff/IBMPlexSans-Regular.woff') format('woff');
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+/* IBM Plex Mono */
+@font-face {
+  font-family: 'IBMPlexMono';
+  src: url('assets/fonts/IBM-Plex-Mono/woff2/IBMPlexMono-SemiBold.woff2') format('woff2'),
+       url('assets/fonts/IBM-Plex-Mono/woff/IBMPlexMono-SemiBold.woff') format('woff');
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'IBMPlexMono';
+  src: url('assets/fonts/IBM-Plex-Mono/woff2/IBMPlexMono-Medium.woff2') format('woff2'),
+       url('assets/fonts/IBM-Plex-Mono/woff/IBMPlexMono-Medium.woff') format('woff');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'IBMPlexMono';
+  src: url('assets/fonts/IBM-Plex-Mono/woff2/IBMPlexMono-Regular.woff2') format('woff2'),
+       url('assets/fonts/IBM-Plex-Mono/woff/IBMPlexMono-Regular.woff') format('woff');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+html, body {
+  font-family: var(--font-base);
+}
+p {
+  font-family: var(--font-paragraph);
+}
+
+h1, h2, h3, h4, h5, h6 { @apply font-sans text-indigo-600 ;
+  font-family: var(--font-base);
+}
+h1, .h1 { @apply py-1 text-indigo-600 ; font-size: clamp(1.44rem, 0.719rem + 3.605vw, 5rem); font-weight: 600 ; }
+h1.woocommerce-products-header__title { @apply font-sans text-indigo-600 ; }
+h2 { @apply text-indigo-600 ; font-size: clamp(3rem, 3vw + 2.4rem, 6rem);  font-weight: 600 }
+.hero { @apply text-indigo-600 ; font-size: clamp(4rem, 18vw + 0.4rem, 22rem); font-weight: 600; }
+h3 { @apply text-indigo-600 font-semibold; }
+h4 { @apply  text-indigo-600 ; font-size: clamp(0.875rem, 0.125vw + 0.85rem, 1rem); line-height: clamp(1.3rem, -0.012vw + 1.315rem, 1.313rem) ; }
+p, .p {  font-size: clamp(0.875rem, 0.125vw + 0.85rem, 1rem); line-height: clamp(1.3rem, -0.012vw + 1.315rem, 1.313rem);  }
+
+a, .a { @apply hover:text-[#FF5C00] ;
+  font-family: var(--font-monospace) !important ;
+}
+.page-title { @apply font-sans text-2xl text-indigo-600 ; }
+
+/* ---- WooCommerce ---- */
+.product_title.entry-title  { @apply ps-2 font-sans text-indigo-600 ; font-size: clamp(1.5rem, 1.5vw + 1.2rem, 3rem); font-weight: 600 ; }
+h2.woocommerce-loop-product__title { @apply ps-2 font-sans  text-[1.1rem] text-indigo-600; font-weight: 400;}
+.woocommerce-Price-amount.amount { @apply text-[0.83rem]  ;}
+.woocommerce-Price-currencySymbol { @apply  text-[0.83rem]  ;}
+
+article {
+  h1 { @apply px-2 xl:px-5 py-1 text-indigo-600; font-size: clamp(0.875rem, 0.625vw + 0.75rem, 1.5rem); line-height: clamp(0.963rem, 0.837vw + 0.795rem, 1.8rem); font-weight: 600 ;}
+  h2 { font-family: var(--font-base) !important;  @apply p-1 ; font-size: clamp(0.875rem, 0.125vw + 0.85rem, 1rem); line-height: clamp(1.3rem, -0.012vw + 1.315rem, 1.313rem) ; }
+  a, .a { font-family: var(--font-base) !important; }
+}
+.wc-block-grid__product-title { @apply  text-indigo-600 ;}
+.lett1r { @apply px-5  font-semibold text-right text-[#FF5C00] ;  font-size: clamp(2.2rem, 7.18vw + 0.764rem, 9.38rem); line-height: clamp(2.2rem, 8.118vw + 0.576rem, 10.318rem) ; }
+.lett2r { @apply font-semibold text-[#FF5C00] ; font-size: clamp(3.38rem, 6.038vw + 2.172rem, 9.38rem); line-height: clamp(3.38rem, 6.038vw + 2.172rem, 9.38rem); }
+.woocommerce-products-header__title { font-size: clamp(1.44rem, 0.719rem + 3.605vw, 5rem); line-height: clamp(1.802rem, 4.757vw + 0.851rem, 6.5rem); font-weight: 600 ;}
+.woocommerce-breadcrumb {@apply w-fit xl:bg-orange-300 xl:ms-1 xl:mt-2   p-1 xl:px-3  font-mono  text-indigo-400  ; font-size: clamp(0.75rem, 0.125vw + 0.725rem, 0.875rem); line-height: clamp(1.125rem, 0.012vw + 1.123rem, 1.138rem);}
+.single-product .woocommerce-breadcrumb { @apply mt-2 ; }
+.tax-product_tag .woocommerce-breadcrumb { @apply mt-2 ; }
+.woocommerce-result-count { @apply font-mono  text-indigo-500 ; }     
+.woocommerce-ordering { @apply py-1.5 font-mono ; } 
+.wc-forward { @apply mx-auto px-3 font-mono text-sm border-2 border-indigo-600 rounded-lg w-auto h-auto justify-center text-indigo-600; }
+.sku_wrapper { @apply ps-2 font-mono ;}
+span.redux { @apply text-[0.81rem] text-indigo-600  my-0 ; }
+a.page-numbers { @apply px-3 font-mono ; }
+/* ---- Listas y textos sueltos ---- */
+span { @apply text-indigo-600 ;}
+.posted_in { @apply ps-2 py-2 font-mono ; font-size: clamp(0.75rem, 0.125vw + 0.725rem, 0.875rem); line-height: clamp(1.125rem, 0.012vw + 1.123rem, 1.138rem);  }
+.tagged_as { @apply ps-2 font-mono ; font-size: clamp(0.75rem, 0.125vw + 0.725rem, 0.875rem); line-height: clamp(1.125rem, 0.012vw + 1.123rem, 1.138rem);  }
+li, .li { @apply  text-slate-800 ; font-size: clamp(0.875rem, 0.125vw + 0.85rem, 1rem); }
+.titulo-producto { @apply font-sans  ps-2 ; }
+.hs { @apply text-slate-800  bg-orange-400 bg-opacity-50 px-1;  }
+.errorPage { font-size: clamp(2rem, 9.057vw + 0.189rem, 11rem); line-height: clamp(2rem, 9.057vw + 0.189rem, 11rem); }
+.product_meta { @apply flex flex-col pt-11 font-mono text-sm text-indigo-600; }
+
+.input-text.qty.text { @apply text-[#FF5C00] ;}
+.single_add_to_cart_button  { @apply mt-5 p-1 ms-2 min-w-24 min-h-12  font-mono text-sm border-2 border-indigo-600  rounded-md justify-center bg-transparent hover:bg-indigo-600 text-indigo-600 hover:text-indigo-300 ; }
+
+/* ---- Pestañas ---- */
+.woocommerce-tabs.wc-tabs-wrapper  { @apply mx-1 my-6 p-2 border-[.22rem] border-indigo-600 min-h-[22dvh]; h2 {font-size: clamp(0.938rem, 0.188vw + 0.9rem, 1.125rem); line-height: clamp(1.406rem, 0.056vw + 1.395rem, 1.463rem)} ; }
+
+.wc-tabs                  { @apply inline-block md:inline-flex font-mono xl:mb-3  py-1.5; font-size: clamp(0.938rem, 0.188vw + 0.9rem, 1.125rem); line-height: clamp(1.406rem, 0.056vw + 1.395rem, 1.463rem);  }
+.description_tab          { @apply bg-transparent px-1 py-1.5 pe-3 text-indigo-500 ; }
+li#tab-title-science      { @apply bg-transparent px-1 py-1.5 md:px-3 text-indigo-500 ; }
+li#tab-title-nature       { @apply bg-transparent px-1 py-1.5 md:px-3 text-indigo-500 ; }
+li#tab-title-wellness     { @apply bg-transparent px-1 py-1.5 md:px-3 text-indigo-500 ; }
+li#tab-title-who          { @apply bg-transparent px-1 py-1.5 md:px-3 text-indigo-500 ; }
+li#tab-title-precautions  { @apply bg-transparent px-1 py-1.5 md:px-3 text-indigo-500 ; }
+li#tab-title-reviews      { @apply bg-transparent px-1 py-1.5 md:px-3 text-indigo-500 ; }
+li#tab-title-shipping     { @apply bg-transparent px-1 py-1.5 md:px-3 text-indigo-500 ; }
+
+.input_search { @apply  text-orange-400 ; }
+
+.verticalcontent { @apply ps-0 text-slate-900; width: 100%; display: none;}
+.tab > div:first-of-type > .verticalcontent { display: block; }
+
+footer {
+  h3 { font-size: clamp(2.8rem, 2.7vw + 2.26rem, 5.5rem); line-height: clamp(2.831rem, 2.73vw + 2.285rem, 5.56rem); }
+  p, .p { @apply  text-slate-800; font-size: clamp(0.875rem, 0.125vw + 0.85rem, 1rem); line-height: clamp(1.3rem, -0.012vw + 1.315rem, 1.313rem); font-weight: 450;};
+  li, .li { @apply font-mono text-indigo-600 hover:text-[#FF5C00]  ; font-size: clamp(0.875rem, 0.125vw + 0.85rem, 1rem); line-height: clamp(1.3rem, -0.012vw + 1.315rem, 1.313rem); font-weight: 450; }
+  a { @apply font-mono text-indigo-600 hover:text-[#FF5C00]  ; font-size: clamp(0.875rem, 0.125vw + 0.85rem, 1rem); line-height: clamp(1.3rem, -0.012vw + 1.315rem, 1.313rem); font-weight: 450; }
+  span { font-size: clamp(3.8rem, 11.2vw + 1.56rem, 15rem); line-height: clamp(3.842rem, 9.099vw + 2.022rem, 12.941rem); font-weight: 600; }
+  .vtl { font-size: clamp(2.8rem, 2.7vw + 2.26rem, 5.5rem); line-height: clamp(2.831rem, 2.73vw + 2.285rem, 5.56rem); }
+}

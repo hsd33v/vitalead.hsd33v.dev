@@ -1,0 +1,79 @@
+
+/* Menú de cristal */
+.fu-nav { 
+  min-height: 2.22rem;
+  backdrop-filter: blur(3px) saturate(150%);
+    -webkit-backdrop-filter: blur(3px) saturate(180%);
+  background-color: rgba(199, 210, 254, 0.75);
+}
+/* Barra de categorías */
+#categoryScroll {
+  padding-left: 0 !important;
+}
+#categoryScroll ul {
+  margin-left: 0 !important;
+  padding-left: 0 !important;
+}
+.sidebar-horizontal {
+  isolation: isolate;
+  width: 100%;
+  overflow: hidden;
+  position: relative;
+  z-index: 50;
+}
+.scroll-track {
+  contain: paint;
+  display: flex;
+  width: max-content;
+  will-change: transform;
+}
+/* Arrastre */
+.scroll-track.is-draggable {
+  cursor: grab;
+  touch-action: pan-y;
+}
+.scroll-track.is-draggable.dragging {
+  cursor: grabbing;
+}
+.scroll-track.is-draggable a {
+  user-select: none;
+  -webkit-user-drag: none;
+}
+.scroll-list {
+  display: flex;
+  gap: 0.75rem;
+  white-space: nowrap;
+}
+.scroll-list li {
+  flex-shrink: 0;
+}
+/* Sin barra de scroll */
+html, body {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+html::-webkit-scrollbar,
+body::-webkit-scrollbar {
+  display: none;
+}
+.auto-scroll { scroll-behavior: auto; -webkit-overflow-scrolling: touch; }
+
+.menu { @apply flex p-2; }
+.menu-item { @apply  px-2 text-indigo-500 dark:text-indigo-400; }
+
+footer {
+  backdrop-filter: blur(16px) saturate(180%);
+    -webkit-backdrop-filter: blur(3px) saturate(180%);
+  background-color: rgba(199, 210, 254, 0.75);
+}
+.site-footer { overflow: clip; }
+.footer-menu { @apply flex flex-row ; }
+.sidebar-shop { @apply min-w-[15dvw]  font-mono font-medium text-indigo-500; }
+.sidebar-horizontal::-webkit-scrollbar { display: none; }
+.sidebar-horizontal { -ms-overflow-style: none; scrollbar-width: none; }
+.vitalP { @apply w-[17rem] md:w-[545px] lg:w-[818px] 2lg:w-[818px] xl:w-[816px] xxl:w-[1090px] 2xl:w-[1088px] 3xl:w-[1360px]  mx-auto; }
+.vitalR { @apply w-[17rem] md:w-[545px] lg:w-[818px] 2lg:w-[1093px] xl:w-[1090px]  xxl:w-[1363px]  3xl:w-[1633px]  mx-auto; }
+.vitalF { @apply w-[17rem] md:w-[545px] lg:w-[818px] 2lg:w-[1093px] xl:w-[1090px]  xxl:w-[1363px]  3xl:w-[1633px]  mx-auto; }
+.container { @apply px-5 pt-5 ; }
+nav.woocommerce-pagination { @apply mt-10 flex justify-center ; }
+ul.page-numbers { @apply flex ; }

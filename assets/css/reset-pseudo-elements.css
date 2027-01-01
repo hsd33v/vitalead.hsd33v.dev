@@ -1,0 +1,17 @@
+/* Apaga ::before y ::after; se reactivan los necesarios */
+
+*::before,
+*::after {
+  content: none !important;
+  display: none !important;
+}
+
+.woocommerce-info::before {
+  content: "\26A0" !important;
+  display: inline !important;
+  margin-right: 10px;
+}
+
+.wc-tabs li::before {
+  content: none !important;
+}
